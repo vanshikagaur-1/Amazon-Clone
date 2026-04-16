@@ -1,0 +1,231 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Amazon Clone</title>
+  <style>
+    * {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      box-sizing: border-box;
+    }
+
+    .navbar {
+      height: 60px;
+      background-color: #0f1111;
+      color: white;
+      display: flex;
+      align-items: center;
+      justify-content: space-evenly;
+    }
+
+    .logo {
+      background-image: url('https://pngimg.com/uploads/amazon/amazon_PNG11.png');
+      background-size: cover;
+      height: 50px;
+      width: 100px;
+    }
+
+    .nav-search {
+      display: flex;
+      width: 600px;
+      height: 40px;
+    }
+
+    .search-select {
+      background-color: #f3f3f3;
+      border: none;
+    }
+
+    .search-input {
+      width: 100%;
+      font-size: 1rem;
+      border: none;
+    }
+
+    .search-icon {
+      width: 45px;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      background-color: orange;
+      color: black;
+      font-size: 1.2rem;
+    }
+
+    .hero-section {
+      background-image: url('https://m.media-amazon.com/images/I/71tIrZqybrL._SX3000_.jpg');
+      height: 350px;
+      background-size: cover;
+    }
+
+    .shop-section {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-evenly;
+      background-color: #e2e7e6;
+    }
+
+    .box {
+      height: 300px;
+      width: 23%;
+      background-color: white;
+      margin-top: 15px;
+      padding: 20px 0px 15px;
+    }
+
+    .box-img {
+      height: 200px;
+      background-size: cover;
+      margin: 1rem 0;
+    }
+
+    .box-content {
+      margin-left: 1rem;
+      margin-right: 1rem;
+    }
+
+    footer {
+      margin-top: 20px;
+    }
+
+    .foot-panel1 {
+      background-color: #37475a;
+      color: white;
+      height: 50px;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+    }
+
+    .foot-panel2 {
+      background-color: #222f3d;
+      color: white;
+      display: flex;
+      justify-content: space-evenly;
+      padding: 20px;
+    }
+
+    ul {
+      list-style: none;
+    }
+
+    ul a {
+      display: block;
+      margin: 10px 0;
+      color: #dddddd;
+    }
+
+    .foot-panel3 {
+      background-color: #222f3d;
+      border-top: 1px solid white;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 70px;
+    }
+
+    .foot-panel4 {
+      background-color: #0f1111;
+      color: white;
+      text-align: center;
+      padding: 10px;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <div class="navbar">
+      <div class="logo"></div>
+
+      <div class="nav-search">
+        <select class="search-select">
+          <option>All</option>
+        </select>
+        <input placeholder="Search Amazon" class="search-input">
+        <div class="search-icon">🔍</div>
+      </div>
+
+      <div>Account</div>
+      <div>Orders</div>
+      <div>Cart</div>
+    </div>
+  </header>
+
+  <div class="hero-section"></div>
+
+  <div class="shop-section">
+
+    <div class="box">
+      <div class="box-content">
+        <h2>Clothes</h2>
+        <div class="box-img" style="background-image:url('https://m.media-amazon.com/images/I/61td4J4VQFL._AC_UL320_.jpg');"></div>
+        <p>See more</p>
+      </div>
+    </div>
+
+    <div class="box">
+      <div class="box-content">
+        <h2>Electronics</h2>
+        <div class="box-img" style="background-image:url('https://m.media-amazon.com/images/I/61LtuGzXeaL._AC_UL320_.jpg');"></div>
+        <p>See more</p>
+      </div>
+    </div>
+
+    <div class="box">
+      <div class="box-content">
+        <h2>Furniture</h2>
+        <div class="box-img" style="background-image:url('https://m.media-amazon.com/images/I/71zfpkr4vFL._AC_UL320_.jpg');"></div>
+        <p>See more</p>
+      </div>
+    </div>
+
+    <div class="box">
+      <div class="box-content">
+        <h2>Beauty</h2>
+        <div class="box-img" style="background-image:url('https://m.media-amazon.com/images/I/61bK6PMOC3L._AC_UL320_.jpg');"></div>
+        <p>See more</p>
+      </div>
+    </div>
+
+  </div>
+
+  <footer>
+    <div class="foot-panel1">Back to Top</div>
+
+    <div class="foot-panel2">
+      <ul>
+        <p>Get to Know Us</p>
+        <a>Careers</a>
+        <a>Blog</a>
+        <a>About</a>
+      </ul>
+
+      <ul>
+        <p>Make Money</p>
+        <a>Sell products</a>
+        <a>Affiliate</a>
+        <a>Advertise</a>
+      </ul>
+
+      <ul>
+        <p>Help</p>
+        <a>Payments</a>
+        <a>Shipping</a>
+        <a>Returns</a>
+      </ul>
+    </div>
+
+    <div class="foot-panel3">
+      <div class="logo"></div>
+    </div>
+
+    <div class="foot-panel4">
+      © 2026 Amazon Clone
+    </div>
+  </footer>
+
+</body>
+</html>
